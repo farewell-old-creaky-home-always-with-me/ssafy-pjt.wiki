@@ -2,8 +2,7 @@
 
 ## 팀 구성
 
-| | |
+| 조성혁 | 임소민 |
 |:---:|:---:|
 | <img src="https://github.com/whqtker.png" width="80"> | <img src="https://github.com/lavendmin.png" width="80"> |
-| 조성혁 | 임소민 |
 | [@whqtker](https://github.com/whqtker) | [@lavendmin](https://github.com/lavendmin) |
